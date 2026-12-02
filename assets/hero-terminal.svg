@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-label="Li Li (Li-0221) - Senior Frontend &amp; Full-Stack Engineer Terminal Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#161722"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="18%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple" cx="86%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="898" height="286" rx="12"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.2; }
+      }
+      .status-dot {
+        animation: pulseDot 2.2s ease-in-out infinite;
+      }
+      .cursor {
+        animation: blinkCursor 1.05s steps(1, end) infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Terminal background -->
+    <rect x="1" y="1" width="898" height="286" rx="12" fill="url(#bg-grad)"/>
+    <rect x="1" y="1" width="898" height="286" rx="12" fill="url(#glow-blue)"/>
+    <rect x="1" y="1" width="898" height="286" rx="12" fill="url(#glow-purple)"/>
+
+    <!-- Title bar -->
+    <rect x="1" y="1" width="898" height="38" fill="#13141f"/>
+    <line x1="1" y1="39" x2="899" y2="39" stroke="#292e42" stroke-width="1"/>
+
+    <!-- Window traffic lights -->
+    <circle cx="24" cy="20" r="5.5" fill="#f7768e"/>
+    <circle cx="42" cy="20" r="5.5" fill="#e0af68"/>
+    <circle cx="60" cy="20" r="5.5" fill="#9ece6a"/>
+
+    <!-- Window title -->
+    <text x="450" y="24" text-anchor="middle" class="mono" font-size="12" fill="#7982a9">
+      li-0221@github — ~/profile — zsh
+    </text>
+
+    <!-- Open to work status pill -->
+    <rect x="742" y="9" width="136" height="22" rx="11" fill="#1b2b24" stroke="#2d4c3b" stroke-width="1"/>
+    <circle cx="757" cy="20" r="3.5" fill="#9ece6a" class="status-dot"/>
+    <text x="768" y="23.5" class="mono" font-size="10.5" font-weight="700" fill="#9ece6a" letter-spacing="0.4">OPEN TO WORK</text>
+
+    <!-- Command 1: whoami -->
+    <text x="28" y="68" class="mono" font-size="13">
+      <tspan fill="#9ece6a" font-weight="700">❯</tspan>
+      <tspan fill="#70a5fd" font-weight="600"> whoami</tspan>
+      <tspan fill="#565f89"> --role</tspan>
+    </text>
+
+    <!-- Identity headline -->
+    <text x="28" y="98" class="sans">
+      <tspan fill="#e4e2e2" font-size="22" font-weight="700">Li Li</tspan>
+      <tspan fill="#565f89" font-size="18"> / </tspan>
+      <tspan fill="#bf91f3" font-size="18" font-weight="600">@Li-0221</tspan>
+      <tspan fill="#38bdae" font-size="14" font-weight="600">  ·  Senior Frontend &amp; Full-Stack Engineer (5+ yrs)</tspan>
+    </text>
+
+    <!-- Command 2: cat stack.json -->
+    <text x="28" y="128" class="mono" font-size="13">
+      <tspan fill="#9ece6a" font-weight="700">❯</tspan>
+      <tspan fill="#70a5fd" font-weight="600"> cat</tspan>
+      <tspan fill="#e0af68"> ./stack.json</tspan>
+    </text>
+
+    <!-- Code container -->
+    <rect x="28" y="140" width="844" height="106" rx="8" fill="#13141f" stroke="#24283b" stroke-width="1"/>
+
+    <!-- Line numbers -->
+    <text x="42" y="162" class="mono" font-size="12" fill="#414868">01</text>
+    <text x="42" y="182" class="mono" font-size="12" fill="#414868">02</text>
+    <text x="42" y="202" class="mono" font-size="12" fill="#414868">03</text>
+    <text x="42" y="222" class="mono" font-size="12" fill="#414868">04</text>
+    <text x="42" y="239" class="mono" font-size="12" fill="#414868">05</text>
+
+    <!-- JSON lines -->
+    <text x="70" y="162" class="mono" font-size="12.5" fill="#7982a9">{</text>
+
+    <text x="70" y="182" class="mono" font-size="12.5">
+      <tspan fill="#70a5fd">  "frontend"</tspan><tspan fill="#7982a9">: [ </tspan>
+      <tspan fill="#9ece6a">"Vue 3"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"Nuxt"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"React"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"Next.js"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"TypeScript"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"Pinia"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#9ece6a">"TanStack"</tspan>
+      <tspan fill="#7982a9"> ],</tspan>
+    </text>
+
+    <text x="70" y="202" class="mono" font-size="12.5">
+      <tspan fill="#70a5fd">  "backend"</tspan><tspan fill="#7982a9">:  [ </tspan>
+      <tspan fill="#38bdae">"Python"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#38bdae">"FastAPI"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#38bdae">"SQLAlchemy"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#38bdae">"NestJS"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#38bdae">"Drizzle"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#38bdae">"PostgreSQL"</tspan>
+      <tspan fill="#7982a9"> ],</tspan>
+    </text>
+
+    <text x="70" y="222" class="mono" font-size="12.5">
+      <tspan fill="#70a5fd">  "craft"</tspan><tspan fill="#7982a9">:    [ </tspan>
+      <tspan fill="#bf91f3">"SSR &amp; SEO"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#bf91f3">"pnpm Monorepo"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#bf91f3">"Docker &amp; CI"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#bf91f3">"Vitest &amp; Playwright"</tspan><tspan fill="#7982a9">, </tspan>
+      <tspan fill="#bf91f3">"AI Workflows"</tspan>
+      <tspan fill="#7982a9"> ]</tspan>
+    </text>
+
+    <text x="70" y="239" class="mono" font-size="12.5" fill="#7982a9">}</text>
+
+    <!-- Bottom prompt + blinking cursor -->
+    <text x="28" y="271" class="mono" font-size="12.5">
+      <tspan fill="#9ece6a" font-weight="700">❯</tspan>
+      <tspan fill="#7982a9"> ready to ship reliable web products</tspan>
+    </text>
+    <rect x="312" y="259" width="8" height="14" rx="1.5" fill="#70a5fd" class="cursor"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="898" height="286" rx="12" fill="none" stroke="#292e42" stroke-width="1.2"/>
+</svg>

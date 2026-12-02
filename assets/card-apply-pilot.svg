@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="164" viewBox="0 0 436 164" role="img" aria-label="apply-pilot - AI Desktop App">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="434" height="162" rx="10"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Card background -->
+    <rect x="1" y="1" width="434" height="162" rx="10" fill="#1a1b27"/>
+    <!-- Top terminal header -->
+    <rect x="1" y="1" width="434" height="36" fill="#141520"/>
+    <line x1="1" y1="37" x2="435" y2="37" stroke="#292e42" stroke-width="1"/>
+
+    <!-- Repo icon -->
+    <g transform="translate(18, 12)" fill="none" stroke="#7982a9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 2.5h8a1.5 1.5 0 0 1 1.5 1.5v9.5a.5.5 0 0 1-.8.4L10 12H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5z"/>
+    </g>
+
+    <!-- Repo title -->
+    <text x="40" y="24" class="mono" font-size="14" font-weight="700" fill="#70a5fd">apply-pilot</text>
+
+    <!-- Category pill -->
+    <rect x="304" y="9" width="114" height="20" rx="10" fill="#1c2b22" stroke="#2e4837" stroke-width="1"/>
+    <text x="361" y="22.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#9ece6a">AI Desktop App</text>
+
+    <!-- Description lines -->
+    <text x="20" y="68" class="sans" font-size="13" fill="#c0caf5">AI-powered desktop job assistant built on Electron</text>
+    <text x="20" y="88" class="sans" font-size="13" fill="#a9b1d6">with resume parsing, LLM scoring &amp; smart filters.</text>
+
+    <!-- Subtle divider -->
+    <line x1="20" y1="122" x2="416" y2="122" stroke="#24283b" stroke-width="1"/>
+
+    <!-- Footer metadata -->
+    <circle cx="25" cy="142" r="4.5" fill="#3178c6"/>
+    <text x="36" y="146" class="mono" font-size="11" font-weight="600" fill="#c0caf5">TypeScript</text>
+    <text x="116" y="146" class="mono" font-size="10.5" fill="#7982a9">Electron · React · shadcn/ui</text>
+    <text x="416" y="146" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#70a5fd">↗ Repo</text>
+  </g>
+
+  <rect x="1" y="1" width="434" height="162" rx="10" fill="none" stroke="#292e42" stroke-width="1.2"/>
+</svg>
